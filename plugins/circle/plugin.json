@@ -1,7 +1,0 @@
-{
-  "name": "circle-skills",
-  "version": "1.0.0",
-  "description": "Circle's open source skills for AI-assisted development. Ship stablecoin apps faster with best-practice guidance for USDC payments, crosschain transfers, wallets, and smart contracts.",
-  "source": "https://github.com/circlefin/skills",
-  "license": "Apache-2.0"
-}
